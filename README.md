@@ -17,8 +17,8 @@ The solution follows a Medallion Architecture (Bronze, Silver, and Gold) to orga
 - Maintain project documentation and version control.
 
 ## Data Architecture
+<img width="1544" height="822" alt="Data Warehouse Project Arch" src="https://github.com/user-attachments/assets/5c01329f-6e93-4725-8a5e-bd79593d63b5" />
 
-<img width="1544" height="912" alt="image" src="https://github.com/user-attachments/assets/f654feba-5650-48b5-95f5-10013435c970" />
 
 
 The project follows a three-layer Medallion Architecture:
